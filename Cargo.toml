@@ -17,7 +17,7 @@ categories = ["command-line-utilities"]
 [dependencies]
 # fs-storage is the fallback iLoader uses when the credential store is unavailable; the other
 # defaults cannot be dropped, isideload 0.4.6 references idevice and serde/derive unconditionally.
-isideload = { version = "0.4.6", features = ["fs-storage"] }
+isideload = { version = "1.0.2", features = ["fs-storage"] }
 serde = { version = "1", features = ["derive"] }
 keyring = { version = "3.6", features = ["apple-native", "windows-native", "linux-native-sync-persistent"] }
 rsa = "0.9"
