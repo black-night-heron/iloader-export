@@ -112,8 +112,9 @@ impl SideloadingStorage for ReadOnly {
         self.inner.retrieve_data(key)
     }
 
-    fn delete(&self, key: &str) -> Result<(), Report> {
-        self.store(key, "")
+    fn delete(&self, key: &str) -> Result<bool, Report> {
+        self.store(key, "")?;
+        Ok(false)
     }
 }
 
