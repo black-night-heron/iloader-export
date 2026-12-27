@@ -135,7 +135,7 @@ pub async fn login(
     anisette_serial: &str,
     storage: Box<dyn SideloadingStorage>,
 ) -> Result<DeveloperSession, Report> {
-    let provider = RemoteV3AnisetteProvider::default()?
+    let provider = RemoteV3AnisetteProvider::default_provider()?
         .set_serial_number(anisette_serial.to_string())
         .set_storage(storage)
         .set_url(&normalize_anisette_url(anisette_server));
